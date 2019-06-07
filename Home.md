@@ -1,5 +1,3 @@
-## poyosu!
-
 poyosu! generates an entire *osu!* skin using code.
 
 ## Usage:
