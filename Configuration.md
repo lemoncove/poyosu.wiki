@@ -1,1 +1,0 @@
-The core of configuration is `config.json`.
