@@ -16,7 +16,8 @@ All parameters are optional.
 | `animation_framerate` | integer | The framerate of most animations in the skin (in frames per second). |
 | `combo_colors` | Color[] | A list of combo colors. |
 | `cursor_inner_color` | Color | The color of the inside part of the cursor. |
-| `cursor_outer_color` | Color | The color of the outside part of the cursor (the glow and border). |
+| `cursor_outer_color` | Color | The color of the outside part of the cursor (ring or border). |
+| `cursor_outer_color` | Color | The color of the cursor glow. |
 | `cursor_glow_enabled` | boolean | If the cursor should have a glow. |
 | `cursor_radius` | float | The radius of the cursor (in pixels). |
 | `cursor_border_enabled` | boolean | If the cursor should have a sharp border. |
