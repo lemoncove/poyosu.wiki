@@ -32,3 +32,4 @@ All parameters are optional.
 | `scorebar_label_flag` | string | Which flag, if enabled, should be displayed beside the scorebar. |
 | `followpoint_enabled` | boolean | If followpoints should be visible. |
 | `followpoint_width` | float | The thickness of followpoints (in pixels). |
+| `judgement_length` | float | The length of judgement animations (in seconds). |
