@@ -12,4 +12,5 @@ Optional parameters are marked with a question mark (?).
 | `scorebar_name` | string | The name which should be displayed on the score bar. If empty, no name will be displayed. |
 | `scorebar_flag` | string | The two-letter [ISO 3166-1 alpha-2](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2) code of the country whose flag should be displayed on the scorebar. Flags are dynamically fetched from *osu!*'s servers ([e.g.](https://osu.ppy.sh/images/flags/US.png)). |
 | `followpoint_width` | float | How thick followpoints should be (in pixels). |
+| `judgement_length` | float | How long the judgement animation should last (in seconds). |
 | `parameters` | [Parameters](Parameters) | The fine-tuned parameters for this skin. This may be empty. |
